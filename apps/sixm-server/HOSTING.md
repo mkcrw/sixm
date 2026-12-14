@@ -254,7 +254,9 @@ reads its console output and sends commands to manage players and resources.
 Stop any running copy first. Don't run it alongside another process manager
 for the same server.
 
-Keep the panel on the host computer. Its password is separate from in-game
+Keep the panel on the host computer. Treat operator access like access to
+the server console. Even with a limited command set, an operator can stop
+the server or ban players. The panel login is separate from in-game
 admin rights. Its restart button runs the same executable again, without
 the update check that the server's own `restart` command performs.
 
