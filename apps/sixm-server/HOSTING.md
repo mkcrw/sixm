@@ -249,15 +249,16 @@ The console itself can always run everything.
 ### Optional local dashboard
 
 If you prefer a browser, [SixAdmin](https://github.com/rpScripts/SixAdmin#run)
-is a separate community tool for one operator. It starts the stock server,
+is a separate community tool. It starts the stock server,
 reads its console output and sends commands to manage players and resources.
 Stop any running copy first. Don't run it alongside another process manager
 for the same server.
 
 Keep the panel on the host computer. Treat operator access like access to
 the server console. Even with a limited command set, an operator can stop
-the server or ban players. The panel login is separate from in-game
-admin rights. Its restart button runs the same executable again, without
+the server or ban players. Use a [viewer or moderator login](https://github.com/rpScripts/SixAdmin#team-access)
+for narrower access. Panel roles are separate from in-game admin rights.
+The panel's restart button runs the same executable again, without
 the update check that the server's own `restart` command performs.
 
 ## 7. Your own resources
